@@ -1,8 +1,8 @@
 [
     {
         "id": "r1",
-        "name": "Maya Chen",
-        "organization": "Apex Ventures",
+        "name": "Camille Dubois",
+        "organization": "Aurelia Ventures",
         "focusTags": [
             "Growth Strategy",
             "Pricing",
@@ -11,12 +11,22 @@
     },
     {
         "id": "r2",
-        "name": "Oliver Smith",
-        "organization": "Nova Capital",
+        "name": "Frederik Nielsen",
+        "organization": "NorthBridge Capital",
         "focusTags": [
             "Corporate Strategy",
             "Analytics",
             "Product"
+        ]
+    },
+    {
+        "id": "r3",
+        "name": "Marta Nowinska",
+        "organization": "Helios Partners",
+        "focusTags": [
+            "M&A",
+            "Transformation",
+            "Strategic Finance"
         ]
     }
 ]

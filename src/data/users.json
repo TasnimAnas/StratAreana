@@ -1,17 +1,17 @@
 [
     {
         "id": "u1",
-        "name": "Ayesha Rahman",
+        "name": "Federico Rinaldi",
         "targetRole": "Strategy Associate",
         "currentRole": "MBA Candidate",
-        "organization": "INSEAD",
-        "score": 84,
-        "percentile": 91,
+        "organization": "HEC Paris",
+        "score": 89,
+        "percentile": 95,
         "skills": {
-            "Market Sizing": 88,
-            "Pricing": 79,
-            "Growth Strategy": 86,
-            "Analytical Rigor": 83
+            "Market Sizing": 91,
+            "Pricing": 86,
+            "Growth Strategy": 90,
+            "Analytical Rigor": 88
         },
         "badges": [
             "Strategic Thinker",
@@ -20,37 +20,37 @@
         ],
         "challengeHistory": [
             {
-                "title": "Market Entry Strategy",
-                "score": 88,
+                "title": "European Market Entry Playbook",
+                "score": 92,
                 "status": "Verified"
             },
             {
-                "title": "Pricing Optimization",
-                "score": 79,
+                "title": "Pricing Optimization for SaaS",
+                "score": 86,
                 "status": "Verified"
             },
             {
                 "title": "Product Expansion",
-                "score": 84,
+                "score": 89,
                 "status": "Verified"
             }
         ],
-        "memoPreview": "Recommend entering Indonesia first through a partner-led channel while delaying direct-market capex until CAC and conversion data de-risk assumptions.",
-        "avatar": "AR"
+        "memoPreview": "Recommend entering Germany and the Netherlands first via partner-assisted sales while delaying direct hiring until payback remains under 14 months.",
+        "avatar": "FR"
     },
     {
         "id": "u2",
-        "name": "Nikhil Mehta",
+        "name": "Mario Conti",
         "targetRole": "Product Strategy Manager",
         "currentRole": "EMBA Candidate",
-        "organization": "Chicago Booth",
-        "score": 81,
-        "percentile": 87,
+        "organization": "SDA Bocconi",
+        "score": 85,
+        "percentile": 90,
         "skills": {
-            "Market Sizing": 80,
-            "Pricing": 85,
-            "Growth Strategy": 82,
-            "Analytical Rigor": 78
+            "Market Sizing": 84,
+            "Pricing": 88,
+            "Growth Strategy": 86,
+            "Analytical Rigor": 82
         },
         "badges": [
             "Pricing Maestro",
@@ -58,59 +58,248 @@
         ],
         "challengeHistory": [
             {
-                "title": "Pricing Optimization",
-                "score": 85,
+                "title": "Pricing Optimization for SaaS",
+                "score": 88,
                 "status": "Verified"
             },
             {
                 "title": "AI Learning Launch",
-                "score": 77,
+                "score": 83,
                 "status": "Verified"
             },
             {
-                "title": "Market Entry Strategy",
-                "score": 81,
+                "title": "European Market Entry Playbook",
+                "score": 84,
                 "status": "Verified"
             }
         ],
-        "memoPreview": "Move to a segmented tier model with value fences, then run a 6-week elasticity test in two enterprise cohorts before global roll-out.",
-        "avatar": "NM"
+        "memoPreview": "Adopt value-based packaging with localized feature fences and validate elasticity in two enterprise cohorts before broader rollout.",
+        "avatar": "MC"
     },
     {
         "id": "u3",
-        "name": "Sara Johnson",
+        "name": "Giulia Esposito",
         "targetRole": "Growth Consultant",
         "currentRole": "Business Analyst",
-        "organization": "Deloitte",
-        "score": 76,
-        "percentile": 74,
+        "organization": "London Business School",
+        "score": 82,
+        "percentile": 86,
         "skills": {
-            "Market Sizing": 71,
-            "Pricing": 77,
-            "Growth Strategy": 80,
-            "Analytical Rigor": 75
+            "Market Sizing": 80,
+            "Pricing": 81,
+            "Growth Strategy": 85,
+            "Analytical Rigor": 82
         },
         "badges": [
-            "Growth Architect"
+            "Growth Architect",
+            "Retention Optimizer"
         ],
         "challengeHistory": [
             {
                 "title": "Product Expansion",
+                "score": 85,
+                "status": "Verified"
+            },
+            {
+                "title": "European Market Entry Playbook",
                 "score": 80,
                 "status": "Verified"
             },
             {
-                "title": "Market Entry Strategy",
-                "score": 72,
-                "status": "Verified"
-            },
-            {
                 "title": "AI Learning Launch",
-                "score": 76,
+                "score": 82,
                 "status": "Verified"
             }
         ],
-        "memoPreview": "Prioritize channel expansion in underserved mid-market segments, backed by retention economics and a reduced onboarding cycle.",
-        "avatar": "SJ"
+        "memoPreview": "Prioritize expansion in high-retention segments and align onboarding with activation milestones to stabilize CAC efficiency.",
+        "avatar": "GE"
+    },
+    {
+        "id": "u4",
+        "name": "Valentina Ferrari",
+        "targetRole": "Corporate Strategy Analyst",
+        "currentRole": "MBA Candidate",
+        "organization": "IESE",
+        "score": 80,
+        "percentile": 83,
+        "skills": {
+            "Market Sizing": 83,
+            "Pricing": 78,
+            "Growth Strategy": 81,
+            "Analytical Rigor": 79
+        },
+        "badges": [
+            "Risk Balancer"
+        ],
+        "challengeHistory": [
+            {
+                "title": "Supply Chain Shock Response",
+                "score": 82,
+                "status": "Verified"
+            },
+            {
+                "title": "Pricing Optimization for SaaS",
+                "score": 77,
+                "status": "Verified"
+            },
+            {
+                "title": "Product Expansion",
+                "score": 80,
+                "status": "Verified"
+            }
+        ],
+        "memoPreview": "Sequence market launch by operational readiness and hedge volatility with dual-vendor sourcing for high-risk inputs.",
+        "avatar": "VF"
+    },
+    {
+        "id": "u5",
+        "name": "Chiara Moretti",
+        "targetRole": "Revenue Operations Lead",
+        "currentRole": "Consultant",
+        "organization": "WHU",
+        "score": 87,
+        "percentile": 93,
+        "skills": {
+            "Market Sizing": 86,
+            "Pricing": 90,
+            "Growth Strategy": 87,
+            "Analytical Rigor": 85
+        },
+        "badges": [
+            "Pricing Maestro",
+            "Decision Precision",
+            "KPI Guardian"
+        ],
+        "challengeHistory": [
+            {
+                "title": "Pricing Optimization for SaaS",
+                "score": 91,
+                "status": "Verified"
+            },
+            {
+                "title": "B2B Sales Funnel Turnaround",
+                "score": 86,
+                "status": "Verified"
+            },
+            {
+                "title": "Profitability Rescue Plan",
+                "score": 84,
+                "status": "Verified"
+            }
+        ],
+        "memoPreview": "Rebuild pricing guardrails by segment, then run weekly margin discipline reviews tied to discount approvals.",
+        "avatar": "CM"
+    },
+    {
+        "id": "u6",
+        "name": "Alessia Gallo",
+        "targetRole": "Business Transformation Manager",
+        "currentRole": "Senior Analyst",
+        "organization": "ESADE",
+        "score": 79,
+        "percentile": 80,
+        "skills": {
+            "Market Sizing": 77,
+            "Pricing": 76,
+            "Growth Strategy": 82,
+            "Analytical Rigor": 81
+        },
+        "badges": [
+            "Execution Planner"
+        ],
+        "challengeHistory": [
+            {
+                "title": "Post-Merger Integration Strategy",
+                "score": 81,
+                "status": "Verified"
+            },
+            {
+                "title": "European Market Entry Playbook",
+                "score": 78,
+                "status": "Verified"
+            },
+            {
+                "title": "Supply Chain Shock Response",
+                "score": 79,
+                "status": "Verified"
+            }
+        ],
+        "memoPreview": "Recommend a phased integration model with shared services first, then go-to-market consolidation after customer risk drops.",
+        "avatar": "AG"
+    },
+    {
+        "id": "u7",
+        "name": "Marta Ricci",
+        "targetRole": "Innovation Strategy Manager",
+        "currentRole": "Product Lead",
+        "organization": "Politecnico di Milano",
+        "score": 83,
+        "percentile": 88,
+        "skills": {
+            "Market Sizing": 81,
+            "Pricing": 82,
+            "Growth Strategy": 87,
+            "Analytical Rigor": 83
+        },
+        "badges": [
+            "Innovation Architect",
+            "Growth Architect"
+        ],
+        "challengeHistory": [
+            {
+                "title": "AI Learning Launch",
+                "score": 88,
+                "status": "Verified"
+            },
+            {
+                "title": "Product Expansion",
+                "score": 84,
+                "status": "Verified"
+            },
+            {
+                "title": "B2B Sales Funnel Turnaround",
+                "score": 79,
+                "status": "Verified"
+            }
+        ],
+        "memoPreview": "Position the AI coach around measurable learning outcomes and pilot in two verticals before scaling account teams.",
+        "avatar": "MR"
+    },
+    {
+        "id": "u8",
+        "name": "Lorenzo De Santis",
+        "targetRole": "Strategic Finance Analyst",
+        "currentRole": "Finance Associate",
+        "organization": "University of St. Gallen",
+        "score": 78,
+        "percentile": 77,
+        "skills": {
+            "Market Sizing": 76,
+            "Pricing": 79,
+            "Growth Strategy": 77,
+            "Analytical Rigor": 80
+        },
+        "badges": [
+            "Unit Economics Expert"
+        ],
+        "challengeHistory": [
+            {
+                "title": "Profitability Rescue Plan",
+                "score": 82,
+                "status": "Verified"
+            },
+            {
+                "title": "Pricing Optimization for SaaS",
+                "score": 78,
+                "status": "Verified"
+            },
+            {
+                "title": "Post-Merger Integration Strategy",
+                "score": 74,
+                "status": "Verified"
+            }
+        ],
+        "memoPreview": "Protect margin by simplifying product bundles and gating custom terms through deal-desk oversight for enterprise accounts.",
+        "avatar": "LD"
     }
 ]

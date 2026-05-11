@@ -1,11 +1,11 @@
 [
     {
         "id": "c1",
-        "title": "Market Entry Strategy",
+        "title": "European Market Entry Playbook",
         "category": "Corporate Strategy",
         "difficulty": "Advanced",
         "timeLimit": 90,
-        "description": "A B2B SaaS company with strong domestic growth is evaluating expansion into Southeast Asia. Recommend a phased market entry strategy.",
+        "description": "A B2B SaaS scale-up with strong UK traction is evaluating expansion into Germany, the Netherlands, and Nordics. Recommend a phased market entry strategy.",
         "keyMetrics": [
             "TAM",
             "CAC Payback",
@@ -14,7 +14,7 @@
     },
     {
         "id": "c2",
-        "title": "Pricing Optimization",
+        "title": "Pricing Optimization for SaaS",
         "category": "Revenue Strategy",
         "difficulty": "Intermediate",
         "timeLimit": 75,
@@ -49,6 +49,58 @@
             "Activation",
             "Enterprise Win Rate",
             "Expansion Revenue"
+        ]
+    },
+    {
+        "id": "c5",
+        "title": "Supply Chain Shock Response",
+        "category": "Operations Strategy",
+        "difficulty": "Advanced",
+        "timeLimit": 80,
+        "description": "A consumer electronics firm is exposed to a sudden supplier disruption. Design a 2-quarter stabilization plan that protects service levels and margin.",
+        "keyMetrics": [
+            "Fill Rate",
+            "Gross Margin",
+            "Working Capital"
+        ]
+    },
+    {
+        "id": "c6",
+        "title": "B2B Sales Funnel Turnaround",
+        "category": "Commercial Excellence",
+        "difficulty": "Intermediate",
+        "timeLimit": 65,
+        "description": "Pipeline volume is healthy but close rates are falling in enterprise accounts. Recommend interventions across qualification, pricing, and deal governance.",
+        "keyMetrics": [
+            "Win Rate",
+            "Sales Cycle",
+            "Pipeline Coverage"
+        ]
+    },
+    {
+        "id": "c7",
+        "title": "Post-Merger Integration Strategy",
+        "category": "M&A",
+        "difficulty": "Advanced",
+        "timeLimit": 95,
+        "description": "Two mid-market software firms completed a merger. Propose the first 180-day integration blueprint balancing synergies, customer retention, and talent risk.",
+        "keyMetrics": [
+            "Synergy Realization",
+            "Net Revenue Retention",
+            "Attrition"
+        ]
+    },
+    {
+        "id": "c8",
+        "title": "Profitability Rescue Plan",
+        "category": "Strategic Finance",
+        "difficulty": "Intermediate",
+        "timeLimit": 70,
+        "description": "A fast-growing subscription business is missing profitability targets despite strong top-line growth. Recommend a plan to restore margin within two quarters.",
+        "keyMetrics": [
+            "Contribution Margin",
+            "Opex Ratio",
+            "Cash Burn"
         ]
     }
 ]
