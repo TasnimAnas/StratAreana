@@ -1,39 +1,45 @@
-import { useState } from 'react'
+import { useState } from "react";
 
 const initialState = {
-  name: '',
-  role: '',
-  email: '',
-  organization: '',
-  message: '',
-}
+  name: "",
+  role: "",
+  email: "",
+  organization: "",
+  message: "",
+};
 
 export default function AccessForm() {
-  const [form, setForm] = useState(initialState)
-  const [success, setSuccess] = useState('')
+  const [form, setForm] = useState(initialState);
+  const [success, setSuccess] = useState("");
 
   const onChange = (field, value) => {
-    setForm((prev) => ({ ...prev, [field]: value }))
-  }
+    setForm((prev) => ({ ...prev, [field]: value }));
+  };
 
   const onSubmit = (event) => {
-    event.preventDefault()
-    setSuccess(`Thanks ${form.name || 'there'}! Your request has been submitted.`)
-    setForm(initialState)
-  }
+    event.preventDefault();
+    setSuccess(
+      `Thanks ${form.name || "there"}! Your request has been submitted.`,
+    );
+    setForm(initialState);
+  };
 
   return (
     <section id="access" className="px-4 pb-20 pt-14 md:px-8">
       <div className="mx-auto w-full max-w-4xl rounded-3xl border border-white/50 bg-white/75 p-6 shadow-2xl backdrop-blur-xl md:p-8">
-        <h2 className="font-display text-3xl font-bold text-slate-900">Request Access</h2>
-        <p className="mt-2 text-sm text-slate-600">Tell us about your goals and team context.</p>
+        <h2 className="font-display text-3xl font-bold text-slate-900">
+          Request Access
+        </h2>
+        <p className="mt-2 text-sm text-slate-600">
+          Tell us about your goals and team context.
+        </p>
 
         <form onSubmit={onSubmit} className="mt-6 grid gap-4 md:grid-cols-2">
           <label className="form-field">
             Name
             <input
               value={form.name}
-              onChange={(e) => onChange('name', e.target.value)}
+              onChange={(e) => onChange("name", e.target.value)}
               required
               placeholder="Your full name"
             />
@@ -42,7 +48,7 @@ export default function AccessForm() {
             Role
             <input
               value={form.role}
-              onChange={(e) => onChange('role', e.target.value)}
+              onChange={(e) => onChange("role", e.target.value)}
               required
               placeholder="MBA Candidate, Recruiter, Manager..."
             />
@@ -52,7 +58,7 @@ export default function AccessForm() {
             <input
               type="email"
               value={form.email}
-              onChange={(e) => onChange('email', e.target.value)}
+              onChange={(e) => onChange("email", e.target.value)}
               required
               placeholder="name@company.com"
             />
@@ -61,7 +67,7 @@ export default function AccessForm() {
             Organization
             <input
               value={form.organization}
-              onChange={(e) => onChange('organization', e.target.value)}
+              onChange={(e) => onChange("organization", e.target.value)}
               placeholder="School or Company"
             />
           </label>
@@ -69,7 +75,7 @@ export default function AccessForm() {
             Message
             <textarea
               value={form.message}
-              onChange={(e) => onChange('message', e.target.value)}
+              onChange={(e) => onChange("message", e.target.value)}
               rows={4}
               placeholder="Share what capabilities you want from StratArena"
             />
@@ -89,5 +95,5 @@ export default function AccessForm() {
         )}
       </div>
     </section>
-  )
+  );
 }

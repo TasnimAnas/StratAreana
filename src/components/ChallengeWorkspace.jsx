@@ -11,16 +11,24 @@ export default function ChallengeWorkspace({
       <div className="mx-auto grid w-full max-w-7xl gap-6 lg:grid-cols-[1.1fr_0.9fr]">
         <div className="workspace-card">
           <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
-            <h2 className="font-display text-2xl font-bold text-slate-900">Active Challenge Workspace</h2>
+            <h2 className="font-display text-2xl font-bold text-slate-900">
+              Active Challenge Workspace
+            </h2>
             <span className="rounded-full border border-orange-200 bg-orange-50 px-3 py-1 text-sm font-semibold text-orange-700">
               Time Left: {timerText}
             </span>
           </div>
 
           <div className="rounded-2xl bg-slate-50 p-4">
-            <p className="text-xs uppercase tracking-wider text-slate-500">Challenge Prompt</p>
-            <h3 className="mt-2 font-display text-xl font-semibold text-slate-900">{challenge.title}</h3>
-            <p className="mt-2 text-sm text-slate-700">{challenge.description}</p>
+            <p className="text-xs uppercase tracking-wider text-slate-500">
+              Challenge Prompt
+            </p>
+            <h3 className="mt-2 font-display text-xl font-semibold text-slate-900">
+              {challenge.title}
+            </h3>
+            <p className="mt-2 text-sm text-slate-700">
+              {challenge.description}
+            </p>
             <div className="mt-3 flex flex-wrap gap-2">
               {challenge.keyMetrics.map((metric) => (
                 <span
@@ -38,7 +46,7 @@ export default function ChallengeWorkspace({
               <span>Assumptions</span>
               <textarea
                 value={memo.assumptions}
-                onChange={(e) => onMemoChange('assumptions', e.target.value)}
+                onChange={(e) => onMemoChange("assumptions", e.target.value)}
                 rows={3}
                 placeholder="Document baseline assumptions and constraints"
               />
@@ -47,7 +55,7 @@ export default function ChallengeWorkspace({
               <span>Recommendation</span>
               <textarea
                 value={memo.recommendation}
-                onChange={(e) => onMemoChange('recommendation', e.target.value)}
+                onChange={(e) => onMemoChange("recommendation", e.target.value)}
                 rows={3}
                 placeholder="State your decision and strategic rationale"
               />
@@ -56,7 +64,7 @@ export default function ChallengeWorkspace({
               <span>Trade-offs</span>
               <textarea
                 value={memo.tradeoffs}
-                onChange={(e) => onMemoChange('tradeoffs', e.target.value)}
+                onChange={(e) => onMemoChange("tradeoffs", e.target.value)}
                 rows={3}
                 placeholder="List alternatives considered and why they were rejected"
               />
@@ -65,7 +73,7 @@ export default function ChallengeWorkspace({
               <span>Expected Business Impact</span>
               <textarea
                 value={memo.impact}
-                onChange={(e) => onMemoChange('impact', e.target.value)}
+                onChange={(e) => onMemoChange("impact", e.target.value)}
                 rows={3}
                 placeholder="Forecast impact on growth, retention, and profitability"
               />
@@ -82,19 +90,28 @@ export default function ChallengeWorkspace({
         </div>
 
         <aside className="workspace-card">
-          <h3 className="font-display text-xl font-semibold text-slate-900">Simulated Verified Review</h3>
+          <h3 className="font-display text-xl font-semibold text-slate-900">
+            Simulated Verified Review
+          </h3>
           {!result ? (
             <p className="mt-4 text-sm text-slate-600">
-              Submit your memo to generate a simulated scorecard with strengths, areas for improvement, and a badge.
+              Submit your memo to generate a simulated scorecard with strengths,
+              areas for improvement, and a badge.
             </p>
           ) : (
             <div className="mt-4 space-y-4">
               <div className="rounded-2xl bg-emerald-50 p-4">
-                <p className="text-xs uppercase tracking-wider text-emerald-700">Score</p>
-                <p className="text-4xl font-bold text-slate-900">{result.score}</p>
+                <p className="text-xs uppercase tracking-wider text-emerald-700">
+                  Score
+                </p>
+                <p className="text-4xl font-bold text-slate-900">
+                  {result.score}
+                </p>
               </div>
               <div>
-                <p className="text-xs uppercase tracking-wider text-slate-500">Strengths</p>
+                <p className="text-xs uppercase tracking-wider text-slate-500">
+                  Strengths
+                </p>
                 <ul className="mt-2 space-y-2 text-sm text-slate-700">
                   {result.strengths.map((item) => (
                     <li key={item} className="rounded-xl bg-sky-50 px-3 py-2">
@@ -104,10 +121,15 @@ export default function ChallengeWorkspace({
                 </ul>
               </div>
               <div>
-                <p className="text-xs uppercase tracking-wider text-slate-500">Improvements</p>
+                <p className="text-xs uppercase tracking-wider text-slate-500">
+                  Improvements
+                </p>
                 <ul className="mt-2 space-y-2 text-sm text-slate-700">
                   {result.improvements.map((item) => (
-                    <li key={item} className="rounded-xl bg-orange-50 px-3 py-2">
+                    <li
+                      key={item}
+                      className="rounded-xl bg-orange-50 px-3 py-2"
+                    >
                       {item}
                     </li>
                   ))}
@@ -121,5 +143,5 @@ export default function ChallengeWorkspace({
         </aside>
       </div>
     </section>
-  )
+  );
 }

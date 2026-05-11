@@ -7,11 +7,13 @@ export default function FeatureStrip({ features }) {
             <span className="text-2xl" aria-hidden="true">
               {feature.icon}
             </span>
-            <h3 className="mt-3 font-display text-lg font-semibold text-slate-900">{feature.title}</h3>
+            <h3 className="mt-3 font-display text-lg font-semibold text-slate-900">
+              {feature.title}
+            </h3>
             <p className="mt-2 text-sm text-slate-600">{feature.description}</p>
           </article>
         ))}
       </div>
     </section>
-  )
+  );
 }

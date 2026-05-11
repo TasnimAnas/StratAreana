@@ -1,29 +1,29 @@
-import { useMemo, useState } from 'react'
-import Logo from './Logo'
+import { useMemo, useState } from "react";
+import Logo from "./Logo";
 
 export default function AuthScreen({ users, recruiters, onLogin }) {
-  const [role, setRole] = useState('candidate')
-  const [name, setName] = useState('')
-  const [email, setEmail] = useState('')
-  const [candidateId, setCandidateId] = useState(users[0]?.id ?? '')
-  const [recruiterId, setRecruiterId] = useState(recruiters[0]?.id ?? '')
+  const [role, setRole] = useState("candidate");
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [candidateId, setCandidateId] = useState(users[0]?.id ?? "");
+  const [recruiterId, setRecruiterId] = useState(recruiters[0]?.id ?? "");
 
   const roleOptions = useMemo(() => {
-    return role === 'candidate' ? users : recruiters
-  }, [role, users, recruiters])
+    return role === "candidate" ? users : recruiters;
+  }, [role, users, recruiters]);
 
-  const selectedId = role === 'candidate' ? candidateId : recruiterId
+  const selectedId = role === "candidate" ? candidateId : recruiterId;
 
   const handleSubmit = (event) => {
-    event.preventDefault()
-    const selectedProfile = roleOptions.find((item) => item.id === selectedId)
+    event.preventDefault();
+    const selectedProfile = roleOptions.find((item) => item.id === selectedId);
     onLogin({
       role,
       accountId: selectedId,
-      name: name.trim() || selectedProfile?.name || 'User',
+      name: name.trim() || selectedProfile?.name || "User",
       email: email.trim(),
-    })
-  }
+    });
+  };
 
   return (
     <div className="flex min-h-screen items-center justify-center px-4 py-14 md:px-8">
@@ -38,40 +38,49 @@ export default function AuthScreen({ users, recruiters, onLogin }) {
                 <Logo className="h-12 w-12" />
                 <div>
                   <p className="font-display text-2xl font-bold">StratArena</p>
-                  <p className="text-xs text-sky-200">AI-era business skill operating system</p>
+                  <p className="text-xs text-sky-200">
+                    AI-era business skill operating system
+                  </p>
                 </div>
               </div>
-              <h1 className="mt-8 font-display text-4xl leading-tight">Prove. Improve. Get Recognized.</h1>
+              <h1 className="mt-8 font-display text-4xl leading-tight">
+                Prove. Improve. Get Recognized.
+              </h1>
               <p className="mt-4 text-sm text-slate-200">
-                Log in to access your role-specific workspace for challenges, profiles, and verified talent insights.
+                Log in to access your role-specific workspace for challenges,
+                profiles, and verified talent insights.
               </p>
             </div>
           </aside>
 
           <main className="p-6 md:p-8">
-            <h2 className="font-display text-2xl font-bold text-slate-900">Login</h2>
-            <p className="mt-1 text-sm text-slate-600">Choose your access mode to continue.</p>
+            <h2 className="font-display text-2xl font-bold text-slate-900">
+              Login
+            </h2>
+            <p className="mt-1 text-sm text-slate-600">
+              Choose your access mode to continue.
+            </p>
 
             <form onSubmit={handleSubmit} className="mt-6 space-y-4">
               <div className="grid gap-3 sm:grid-cols-2">
                 <button
                   type="button"
-                  onClick={() => setRole('candidate')}
+                  onClick={() => setRole("candidate")}
                   className={`rounded-xl border px-4 py-3 text-sm font-semibold transition ${
-                    role === 'candidate'
-                      ? 'border-sky-400 bg-sky-50 text-sky-700'
-                      : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                    role === "candidate"
+                      ? "border-sky-400 bg-sky-50 text-sky-700"
+                      : "border-slate-200 bg-white text-slate-600 hover:bg-slate-50"
                   }`}
                 >
                   Candidate / Student
                 </button>
                 <button
                   type="button"
-                  onClick={() => setRole('recruiter')}
+                  onClick={() => setRole("recruiter")}
                   className={`rounded-xl border px-4 py-3 text-sm font-semibold transition ${
-                    role === 'recruiter'
-                      ? 'border-emerald-400 bg-emerald-50 text-emerald-700'
-                      : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                    role === "recruiter"
+                      ? "border-emerald-400 bg-emerald-50 text-emerald-700"
+                      : "border-slate-200 bg-white text-slate-600 hover:bg-slate-50"
                   }`}
                 >
                   Recruiter
@@ -97,7 +106,7 @@ export default function AuthScreen({ users, recruiters, onLogin }) {
                 />
               </label>
 
-              {role === 'candidate' ? (
+              {role === "candidate" ? (
                 <label className="form-field">
                   Candidate Account
                   <select
@@ -133,12 +142,15 @@ export default function AuthScreen({ users, recruiters, onLogin }) {
                 type="submit"
                 className="w-full rounded-2xl bg-gradient-to-r from-sky-500 via-teal-500 to-fuchsia-500 px-5 py-3 font-semibold text-white shadow-[0_16px_44px_rgba(56,189,248,0.35)] transition hover:scale-[1.01]"
               >
-                Continue to {role === 'candidate' ? 'Candidate Workspace' : 'Recruiter Workspace'}
+                Continue to{" "}
+                {role === "candidate"
+                  ? "Candidate Workspace"
+                  : "Recruiter Workspace"}
               </button>
             </form>
           </main>
         </div>
       </div>
     </div>
-  )
+  );
 }

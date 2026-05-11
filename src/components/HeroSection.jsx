@@ -1,6 +1,9 @@
 export default function HeroSection({ featuredChallenge }) {
   return (
-    <section id="home" className="relative overflow-hidden px-4 pb-20 pt-14 md:px-8">
+    <section
+      id="home"
+      className="relative overflow-hidden px-4 pb-20 pt-14 md:px-8"
+    >
       <div className="aurora-bg pointer-events-none" aria-hidden="true" />
       <div className="mx-auto grid w-full max-w-7xl gap-10 lg:grid-cols-[1.08fr_0.92fr]">
         <div>
@@ -11,7 +14,8 @@ export default function HeroSection({ featuredChallenge }) {
             Prove. Improve. Get Recognized.
           </h1>
           <p className="mt-5 max-w-xl text-lg text-slate-600">
-            Solve real business challenges, receive verified scores, and build a profile recruiters can trust.
+            Solve real business challenges, receive verified scores, and build a
+            profile recruiters can trust.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a
@@ -29,15 +33,21 @@ export default function HeroSection({ featuredChallenge }) {
           </div>
           <div className="mt-8 grid gap-3 text-sm text-slate-700 sm:grid-cols-3">
             <div className="glass-card p-4">
-              <p className="text-xs uppercase tracking-wider text-sky-700">Live Score</p>
+              <p className="text-xs uppercase tracking-wider text-sky-700">
+                Live Score
+              </p>
               <p className="mt-1 text-3xl font-bold text-slate-900">82/100</p>
             </div>
             <div className="glass-card p-4">
-              <p className="text-xs uppercase tracking-wider text-emerald-700">Current Rank</p>
+              <p className="text-xs uppercase tracking-wider text-emerald-700">
+                Current Rank
+              </p>
               <p className="mt-1 text-3xl font-bold text-slate-900">#12</p>
             </div>
             <div className="glass-card p-4">
-              <p className="text-xs uppercase tracking-wider text-violet-700">Badges Earned</p>
+              <p className="text-xs uppercase tracking-wider text-violet-700">
+                Badges Earned
+              </p>
               <p className="mt-1 text-3xl font-bold text-slate-900">7</p>
             </div>
           </div>
@@ -46,8 +56,12 @@ export default function HeroSection({ featuredChallenge }) {
         <div className="relative">
           <div className="dashboard-preview">
             <div className="mb-5 flex items-center justify-between">
-              <h3 className="font-display text-xl font-semibold text-slate-900">Live Skill Graph</h3>
-              <span className="rounded-full bg-emerald-100 px-3 py-1 text-xs font-bold text-emerald-700">Verified</span>
+              <h3 className="font-display text-xl font-semibold text-slate-900">
+                Live Skill Graph
+              </h3>
+              <span className="rounded-full bg-emerald-100 px-3 py-1 text-xs font-bold text-emerald-700">
+                Verified
+              </span>
             </div>
             <div className="mb-6 h-2 overflow-hidden rounded-full bg-slate-100">
               <div className="h-full w-[82%] rounded-full bg-gradient-to-r from-sky-500 to-emerald-500" />
@@ -67,17 +81,25 @@ export default function HeroSection({ featuredChallenge }) {
               </div>
               <div className="rounded-2xl bg-violet-50 p-4">
                 <p className="text-xs text-slate-500">Recent Badge</p>
-                <p className="mt-1 text-sm font-bold text-violet-700">Decision Precision</p>
+                <p className="mt-1 text-sm font-bold text-violet-700">
+                  Decision Precision
+                </p>
               </div>
             </div>
             <div className="mt-5 rounded-2xl border border-slate-200 bg-white p-4">
-              <p className="text-xs uppercase tracking-wider text-slate-500">Recent Challenge</p>
-              <p className="mt-1 font-semibold text-slate-900">{featuredChallenge.title}</p>
-              <p className="mt-2 text-sm text-slate-600">{featuredChallenge.description}</p>
+              <p className="text-xs uppercase tracking-wider text-slate-500">
+                Recent Challenge
+              </p>
+              <p className="mt-1 font-semibold text-slate-900">
+                {featuredChallenge.title}
+              </p>
+              <p className="mt-2 text-sm text-slate-600">
+                {featuredChallenge.description}
+              </p>
             </div>
           </div>
         </div>
       </div>
     </section>
-  )
+  );
 }

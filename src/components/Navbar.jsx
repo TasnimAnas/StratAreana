@@ -1,13 +1,13 @@
-import Logo from './Logo'
+import Logo from "./Logo";
 
 export default function Navbar({
   navItems,
   activeNavId,
   onNavItemClick,
-  title = 'StratArena',
-  subtitle = 'AI-era skill operating system',
-  ctaLabel = 'Request Access',
-  ctaHref = '#access',
+  title = "StratArena",
+  subtitle = "AI-era skill operating system",
+  ctaLabel = "Request Access",
+  ctaHref = "#access",
   onCtaClick,
 }) {
   return (
@@ -16,7 +16,9 @@ export default function Navbar({
         <a href="#home" className="flex items-center gap-3">
           <Logo className="h-11 w-11" />
           <div>
-            <p className="font-display text-xl font-bold tracking-tight text-slate-900">{title}</p>
+            <p className="font-display text-xl font-bold tracking-tight text-slate-900">
+              {title}
+            </p>
             <p className="text-xs text-teal-700">{subtitle}</p>
           </div>
         </a>
@@ -26,7 +28,7 @@ export default function Navbar({
               {onNavItemClick ? (
                 <button
                   type="button"
-                  className={`nav-pill ${activeNavId === item.id ? 'bg-white text-slate-900 shadow-md' : ''}`}
+                  className={`nav-pill ${activeNavId === item.id ? "bg-white text-slate-900 shadow-md" : ""}`}
                   onClick={() => onNavItemClick(item.id)}
                 >
                   {item.label}
@@ -57,5 +59,5 @@ export default function Navbar({
         )}
       </nav>
     </header>
-  )
+  );
 }
