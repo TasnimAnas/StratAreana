@@ -1,0 +1,22 @@
+[
+    {
+        "id": "r1",
+        "name": "Maya Chen",
+        "organization": "Apex Ventures",
+        "focusTags": [
+            "Growth Strategy",
+            "Pricing",
+            "Market Entry"
+        ]
+    },
+    {
+        "id": "r2",
+        "name": "Oliver Smith",
+        "organization": "Nova Capital",
+        "focusTags": [
+            "Corporate Strategy",
+            "Analytics",
+            "Product"
+        ]
+    }
+]

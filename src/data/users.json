@@ -1,0 +1,116 @@
+[
+    {
+        "id": "u1",
+        "name": "Ayesha Rahman",
+        "targetRole": "Strategy Associate",
+        "currentRole": "MBA Candidate",
+        "organization": "INSEAD",
+        "score": 84,
+        "percentile": 91,
+        "skills": {
+            "Market Sizing": 88,
+            "Pricing": 79,
+            "Growth Strategy": 86,
+            "Analytical Rigor": 83
+        },
+        "badges": [
+            "Strategic Thinker",
+            "Data-Backed Decision Maker",
+            "Market Entry Pro"
+        ],
+        "challengeHistory": [
+            {
+                "title": "Market Entry Strategy",
+                "score": 88,
+                "status": "Verified"
+            },
+            {
+                "title": "Pricing Optimization",
+                "score": 79,
+                "status": "Verified"
+            },
+            {
+                "title": "Product Expansion",
+                "score": 84,
+                "status": "Verified"
+            }
+        ],
+        "memoPreview": "Recommend entering Indonesia first through a partner-led channel while delaying direct-market capex until CAC and conversion data de-risk assumptions.",
+        "avatar": "AR"
+    },
+    {
+        "id": "u2",
+        "name": "Nikhil Mehta",
+        "targetRole": "Product Strategy Manager",
+        "currentRole": "EMBA Candidate",
+        "organization": "Chicago Booth",
+        "score": 81,
+        "percentile": 87,
+        "skills": {
+            "Market Sizing": 80,
+            "Pricing": 85,
+            "Growth Strategy": 82,
+            "Analytical Rigor": 78
+        },
+        "badges": [
+            "Pricing Maestro",
+            "Execution Planner"
+        ],
+        "challengeHistory": [
+            {
+                "title": "Pricing Optimization",
+                "score": 85,
+                "status": "Verified"
+            },
+            {
+                "title": "AI Learning Launch",
+                "score": 77,
+                "status": "Verified"
+            },
+            {
+                "title": "Market Entry Strategy",
+                "score": 81,
+                "status": "Verified"
+            }
+        ],
+        "memoPreview": "Move to a segmented tier model with value fences, then run a 6-week elasticity test in two enterprise cohorts before global roll-out.",
+        "avatar": "NM"
+    },
+    {
+        "id": "u3",
+        "name": "Sara Johnson",
+        "targetRole": "Growth Consultant",
+        "currentRole": "Business Analyst",
+        "organization": "Deloitte",
+        "score": 76,
+        "percentile": 74,
+        "skills": {
+            "Market Sizing": 71,
+            "Pricing": 77,
+            "Growth Strategy": 80,
+            "Analytical Rigor": 75
+        },
+        "badges": [
+            "Growth Architect"
+        ],
+        "challengeHistory": [
+            {
+                "title": "Product Expansion",
+                "score": 80,
+                "status": "Verified"
+            },
+            {
+                "title": "Market Entry Strategy",
+                "score": 72,
+                "status": "Verified"
+            },
+            {
+                "title": "AI Learning Launch",
+                "score": 76,
+                "status": "Verified"
+            }
+        ],
+        "memoPreview": "Prioritize channel expansion in underserved mid-market segments, backed by retention economics and a reduced onboarding cycle.",
+        "avatar": "SJ"
+    }
+]

@@ -1,0 +1,27 @@
+[
+    {
+        "title": "Real Challenges",
+        "description": "Case prompts designed from real market decisions across growth, pricing, and expansion.",
+        "icon": "⚙"
+    },
+    {
+        "title": "Verified Scoring",
+        "description": "Transparent rubrics and AI-assisted review to produce reliable, recruiter-ready scores.",
+        "icon": "✓"
+    },
+    {
+        "title": "Live Leaderboards",
+        "description": "Benchmark performance against peers by role, cohort, and skill focus.",
+        "icon": "↗"
+    },
+    {
+        "title": "Skill Profiles",
+        "description": "A dynamic profile with challenge history, memo excerpts, and proof-of-skill badges.",
+        "icon": "◈"
+    },
+    {
+        "title": "Recruiter Visibility",
+        "description": "Let hiring teams filter verified talent by role-fit, competencies, and decision quality.",
+        "icon": "◎"
+    }
+]

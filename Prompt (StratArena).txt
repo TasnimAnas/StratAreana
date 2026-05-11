@@ -1,0 +1,45 @@
+Create a full working webapp for StratArena.
+
+StratArena is a real SaaS-style proof-of-skill platform for business talent. It helps MBA/EMBA candidates and professionals solve real-world business challenges, submit decision memos, receive verified scores, earn badges, appear on leaderboards, and build recruiter-facing skill profiles.
+
+Important: Do not make it look like a pitch deck, investor page, or business model website. Make it look like a real running platform.
+
+Design style:
+clean white futuristic SaaS UI, sky blue, forest green, accents, electric pink highlights, orange and purple secondary accents, glassmorphism cards, soft gradients, glowing icons, premium shadows, rounded corners, animated hover effects, smooth scrolling, clean modern typography, responsive desktop and mobile layout.
+
+Use this brand feel:
+A premium AI-era business skill operating system.
+
+Use the provided knight/chess horse logo as the StratArena logo. Put it in the navbar and dashboard sidebar with a soft teal glow.
+
+Main headline:
+“Prove. Improve. Get Recognized.”
+
+Subheadline:
+“Solve real business challenges, receive verified scores, and build a profile recruiters can trust.”
+
+Navigation:
+Challenges, Leaderboard, Dashboard, Profile, For Recruiters
+
+Sections to include:
+1. Hero section with futuristic dashboard preview, score widgets, skill graph, badges, recent challenge card, and glowing CTA buttons.
+2. Feature strip with glowing cards: Real Challenges, Verified Scoring, Live Leaderboards, Skill Profiles, Recruiter Visibility.
+3. Featured Challenges section with cards for Market Entry Strategy, Pricing Optimization, Product Expansion, and AI Learning Launch.
+4. Active Challenge Workspace with a challenge prompt, timer, memo fields for assumptions, recommendation, trade-offs, and expected business impact.
+5. Submit Memo button that shows a simulated result using JavaScript: Score 82/100, strengths, improvements, and earned badge.
+6. Candidate Dashboard with sidebar, analytics widgets, progress bars, badges, challenge history, and percentile ranking.
+7. Verified Skill Profile with avatar, target role, score, badges, challenge history, skill breakdown, and decision memo preview.
+8. Leaderboard with ranks, avatars, scores, and highlighted current user.
+9. Recruiter View with candidate filters, skill tags, memo previews, score comparison, and shortlist buttons.
+10. Access form with name, role, email, organization, message, Request Access button, and success message after submit.
+
+Functional requirements:
+The website must be fully responsive.
+Use smooth scrolling.
+Use sticky navigation.
+Use hover animations.
+Everything must work immediately.
+
+Final output:
+Generate the complete project code in different files required. Do not explain anything. Only output the code. Use reactjs talwindcss and the data should be just in a folder data/ different json files like users.json, challange.json...
+Make different users for different views and working functionalities for demos

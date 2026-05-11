@@ -1,0 +1,20 @@
+[
+    {
+        "rank": 1,
+        "userId": "u1",
+        "score": 884,
+        "streak": 9
+    },
+    {
+        "rank": 2,
+        "userId": "u2",
+        "score": 861,
+        "streak": 7
+    },
+    {
+        "rank": 3,
+        "userId": "u3",
+        "score": 812,
+        "streak": 5
+    }
+]

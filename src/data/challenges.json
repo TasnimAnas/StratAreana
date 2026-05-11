@@ -1,0 +1,54 @@
+[
+    {
+        "id": "c1",
+        "title": "Market Entry Strategy",
+        "category": "Corporate Strategy",
+        "difficulty": "Advanced",
+        "timeLimit": 90,
+        "description": "A B2B SaaS company with strong domestic growth is evaluating expansion into Southeast Asia. Recommend a phased market entry strategy.",
+        "keyMetrics": [
+            "TAM",
+            "CAC Payback",
+            "Partner Velocity"
+        ]
+    },
+    {
+        "id": "c2",
+        "title": "Pricing Optimization",
+        "category": "Revenue Strategy",
+        "difficulty": "Intermediate",
+        "timeLimit": 75,
+        "description": "A productivity platform has slowing conversion from trial to paid. Design a pricing architecture that improves monetization while protecting retention.",
+        "keyMetrics": [
+            "ARPU",
+            "Trial Conversion",
+            "Gross Retention"
+        ]
+    },
+    {
+        "id": "c3",
+        "title": "Product Expansion",
+        "category": "Growth",
+        "difficulty": "Intermediate",
+        "timeLimit": 70,
+        "description": "A marketplace with PMF in one vertical wants to expand into adjacent categories. Propose the expansion roadmap and risk controls.",
+        "keyMetrics": [
+            "LTV:CAC",
+            "Supply Density",
+            "Attach Rate"
+        ]
+    },
+    {
+        "id": "c4",
+        "title": "AI Learning Launch",
+        "category": "Innovation",
+        "difficulty": "Advanced",
+        "timeLimit": 85,
+        "description": "An education startup is launching an AI coach for enterprise learning. Recommend positioning, rollout sequence, and unit economics guardrails.",
+        "keyMetrics": [
+            "Activation",
+            "Enterprise Win Rate",
+            "Expansion Revenue"
+        ]
+    }
+]
