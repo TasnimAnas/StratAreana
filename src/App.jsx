@@ -157,6 +157,10 @@ function App() {
     return "dashboard";
   }, [location.pathname]);
 
+  const isCandidateSolveRoute =
+    session?.role === "candidate" &&
+    location.pathname.startsWith("/candidate/problems/");
+
   useEffect(() => {
     const storedSession = localStorage.getItem(SESSION_STORAGE_KEY);
     if (!storedSession) return;
@@ -180,15 +184,19 @@ function App() {
   }, [session]);
 
   useEffect(() => {
+    if (!isCandidateSolveRoute) return;
     setSecondsLeft((activeChallenge?.timeLimit ?? 60) * 60);
-  }, [activeChallenge]);
+  }, [activeChallenge, isCandidateSolveRoute]);
 
   useEffect(() => {
+    if (!isCandidateSolveRoute) return;
+
     const intervalId = setInterval(() => {
       setSecondsLeft((value) => (value > 0 ? value - 1 : 0));
     }, 1000);
+
     return () => clearInterval(intervalId);
-  }, []);
+  }, [isCandidateSolveRoute]);
 
   const handleMemoChange = (value) => {
     setMemo(value);
